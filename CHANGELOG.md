@@ -1,5 +1,25 @@
 # Changelog
 
+## [1.4.1](https://github.com/a2aproject/a2a-python/compare/v1.4.0...v1.4.1) (2026-12-04)
+
+
+### Features
+
+* **server:** check required extensions on every method ([#1518](https://github.com/a2aproject/a2a-python/issues/1518)) ([e7d46cd](https://github.com/a2aproject/a2a-python/commit/e7d46cdf5d4cb20e2afac9a73a345172cc654220))
+
+
+### Bug Fixes
+
+* **client:** keep send-message defaults local to each request ([#1550](https://github.com/a2aproject/a2a-python/issues/1550)) ([bc3b001](https://github.com/a2aproject/a2a-python/commit/bc3b0019b3d1fbbd46172e3882339cdb39949b36))
+* **client:** match exact media type before parsing SSE responses ([#1562](https://github.com/a2aproject/a2a-python/issues/1562)) ([682bc65](https://github.com/a2aproject/a2a-python/commit/682bc6586db0508631d18015b14a02b47bfb33bd))
+* **compat:** map v0.3 JSON-RPC error bodies sent with a non-2xx status ([#1519](https://github.com/a2aproject/a2a-python/issues/1519)) ([84f65ee](https://github.com/a2aproject/a2a-python/commit/84f65ee712c9c73728f10ce14980e1178caff20e))
+* **compat:** recognize v0.3 artifact updates that omit kind ([#1585](https://github.com/a2aproject/a2a-python/issues/1585)) ([0038d8f](https://github.com/a2aproject/a2a-python/commit/0038d8ff0a6ba78598988b0681f48c8f3fe050f8))
+* **plugins:** don't fail calls on interface URLs without a valid port ([#1573](https://github.com/a2aproject/a2a-python/issues/1573)) ([c357a8f](https://github.com/a2aproject/a2a-python/commit/c357a8f20a9e466dadf79d99c450fa68360bb694))
+* **server:** retire ActiveTask when startup is cancelled ([#1555](https://github.com/a2aproject/a2a-python/issues/1555)) ([3d63d15](https://github.com/a2aproject/a2a-python/commit/3d63d15f9627e38fdc14524e2cd8bbc8a20373ea))
+* **server:** return a parse error for a deeply nested JSON-RPC body ([#1568](https://github.com/a2aproject/a2a-python/issues/1568)) ([ada2166](https://github.com/a2aproject/a2a-python/commit/ada2166abe17156031ca8024d6746dc3f786edb3))
+* **server:** write v0.3-format rows to a custom table_name ([#1544](https://github.com/a2aproject/a2a-python/issues/1544)) ([e8de541](https://github.com/a2aproject/a2a-python/commit/e8de5418e697c3c6e13e9c0f9a537e15befda737))
+* **utils:** close underlying async generator when rest_stream_error_handler wrapper closes ([#1526](https://github.com/a2aproject/a2a-python/issues/1526)) ([1ff3d93](https://github.com/a2aproject/a2a-python/commit/1ff3d93fc024290315e67d87504565520ce6029b))
+
 ## [1.4.0](https://github.com/a2aproject/a2a-python/compare/v1.3.1...v1.4.0) (2026-11-30)
 
 
